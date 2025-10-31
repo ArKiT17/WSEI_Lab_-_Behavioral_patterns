@@ -8,7 +8,6 @@ import Staff.Factories.LecturerFactory;
 import Staff.Factories.StudentFactory;
 import Staff.Factories.UserFactory;
 import Staff.Users.User;
-import Staff.Users.UserType;
 
 public class Main {
     public static void main(String[] args) {
@@ -24,9 +23,9 @@ public class Main {
         UserFactory lecturerFactory = new LecturerFactory();
         UserFactory studentFactory = new StudentFactory();
 
-        User admin = adminFactory.createUser(1L, "ad1", UserType.ADMIN);
-        User lecturer = lecturerFactory.createUser(1001L, "lec1", UserType.LECTURER);
-        User student = studentFactory.createUser(10001L, "stu1", UserType.STUDENT);
+        User admin = adminFactory.createUser(1L, "ad1");
+        User lecturer = lecturerFactory.createUser(1001L, "lec1");
+        User student = studentFactory.createUser(10001L, "stu1");
 
         admin.showPermissions();
         lecturer.showPermissions();

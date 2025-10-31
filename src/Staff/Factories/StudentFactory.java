@@ -6,7 +6,7 @@ import Staff.Users.UserType;
 
 public class StudentFactory extends UserFactory {
     @Override
-    public User createUser(Long id, String name, UserType userType) {
-        return new StudentUser(id, name, userType);
+    public User createUser(Long id, String name) {
+        return new StudentUser(id, name, UserType.STUDENT);
     }
 }

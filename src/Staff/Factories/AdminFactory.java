@@ -6,7 +6,7 @@ import Staff.Users.UserType;
 
 public class AdminFactory extends UserFactory {
     @Override
-    public User createUser(Long id, String name, UserType userType) {
-        return new AdminUser(id, name, userType);
+    public User createUser(Long id, String name) {
+        return new AdminUser(id, name, UserType.ADMIN);
     }
 }
